@@ -1,0 +1,12 @@
+DEPLOYMENT CHECKLIST
+[ ] Replace the development SECRET_KEY with a secure environment variable
+[ ] Set DJANGO_DEBUG=False
+[ ] Set DJANGO_ALLOWED_HOSTS to your exact host name
+[ ] Run migrations on the host
+[ ] Create a superuser on the host
+[ ] Run collectstatic --noinput
+[ ] Configure /static/ and /media/ mappings
+[ ] Test admin login
+[ ] Test profile and project image uploads
+[ ] Back up db.sqlite3 and media files regularly
+[ ] Confirm host storage is persistent before relying on SQLite uploads
